@@ -57,15 +57,6 @@ Based in Indonesia. I build data-heavy backends, CLI tools, and cozy dev environ
 
 ---
 
-## 📊 Public stats
-
-<a href="https://github.com/radiaku">
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=radiaku&show_icons=true&hide_title=true&theme=transparent" />
-</a>
-
-<a href="https://github.com/radiaku">
-  <img alt="Top Langs" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radiaku&layout=compact&theme=transparent" />
-</a>
 
 ## 📊 Private stats
 <img alt="GitHub Metrics" src="./github-metrics.svg" />
